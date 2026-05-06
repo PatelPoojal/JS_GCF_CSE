@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage of Parul</title>
+    <style>
+        h1{
+            color: blue;
+        }
+        label{
+            color: pink;
+
+        }
+        input{
+            color: green;
+        }
+        *{
+            text-align: start;
+        }
+        form{
+            border: 2px solid black;
+            border-radius: 10px;    
+            background-color: cornflowerblue;
+        }
+        </style>
+        <link rel="icon" href="">
+</head>
+<body>
+    <form action = "" method="post">
+        <h1>Welcome to Parul</h1>
+        <label for="name">UserName</label>
+        <input type="text" name="name" id="name"><br><br>
+        
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password"><br><br>
+        
+        <input type="submit" name="submit" id="submit" value="Submit" onclick="p1()">
+    </form>
+    <script>
+        function p1(){
+            document.write("Welcome to Parul");
+            
+            alert("Welcome to Parul");
+        }
+    </script>
+</body>
+</html>
